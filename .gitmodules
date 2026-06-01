@@ -1,0 +1,15 @@
+[submodule "go-patterns"]
+	path = go-patterns
+	url = https://github.com/nord-winter/go-patterns
+[submodule "observability-stack"]
+	path = observability-stack
+	url = https://github.com/nord-winter/observability-stack
+[submodule "terraform-gcp-modules"]
+	path = terraform-gcp-modules
+	url = https://github.com/nord-winter/terraform-gcp-modules
+[submodule "k8s-platform"]
+	path = k8s-platform
+	url = https://github.com/nord-winter/k8s-platform
+[submodule "ai-infra"]
+	path = ai-infra
+	url = https://github.com/nord-winter/ai-infra

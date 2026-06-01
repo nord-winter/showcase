@@ -1,7 +1,3 @@
-# Vladislav Simutin (Vin)
-
-Platform engineer — **Go · GCP · Kubernetes · Terraform · Observability · AI/RAG**
-
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)](https://go.dev/)
 [![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
@@ -9,19 +5,7 @@ Platform engineer — **Go · GCP · Kubernetes · Terraform · Observability ·
 [![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)](https://prometheus.io/)
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)](https://grafana.com/)
 
-Five standalone repositories — each one a runnable, readable example of a production pattern in a domain I work in.
-
----
-
-## Reviewer path (~5 min)
-
-| Order | What to open | Proves |
-|-------|----------------|--------|
-| 1 | [observability-stack](https://github.com/nord-winter/observability-stack) → `docker compose up --build` | Metrics, Grafana, k6 |
-| 2 | [go-patterns](https://github.com/nord-winter/go-patterns) → `go test ./...` | Go concurrency + patterns |
-| 3 | [terraform-gcp-modules](https://github.com/nord-winter/terraform-gcp-modules) → decision matrix + `dev-vm-schedule` example | Cost / infra judgment |
-| 4 | [terraform-gcp-modules/docs/adr-vm-lifecycle.md](https://github.com/nord-winter/terraform-gcp-modules/blob/main/docs/adr-vm-lifecycle.md) | Advanced VM on-demand pattern (honest trade-offs) |
-| 5 | [k8s-platform](https://github.com/nord-winter/k8s-platform) → `helm template my-service ./helm/service-chart` | Platform K8s defaults |
+This project is designed to showcase my engineering skills without proprietary code or sensitive data. Each repository is a standalone, runnable example of a production pattern — real implementations, real trade-offs, plenty to discuss in an interview.
 
 ---
 
@@ -62,8 +46,3 @@ cd ai-infra && go run ./cmd/demo
 
 - [GitHub](https://github.com/nord-winter)
 
----
-
-## License
-
-Apache License 2.0
